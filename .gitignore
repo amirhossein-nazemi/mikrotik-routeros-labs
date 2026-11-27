@@ -1,0 +1,20 @@
+# Local files / secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa*
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Do not publish proprietary OS or VM images
+*.qcow2
+*.vmdk
+*.vdi
+*.iso
+*.bin
