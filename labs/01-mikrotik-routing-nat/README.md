@@ -33,7 +33,7 @@ The main focus is DHCP Configuration, Routing between separate LAN segments, Sou
 
 **Management Tool:** Mikrotik WinBox, Ultra VNCViewer
 
-## Network Topology
+## 🗺️ Network Topology
 
 ![Network_Topology](screenshots/01-network-topology.png)
 
@@ -106,7 +106,7 @@ Restricting the NAT rule to the WAN interface prevents unnecessary address trans
 
 ![NAT Action](screenshots/16-nat-action.png)
 
-## Verification
+## ✅ Verification
 
 ### Internal Connectivity
 
