@@ -1,15 +1,164 @@
-# MikroTik RouterOS Labs
+# \# MikroTik RouterOS Labs
 
-Practical MikroTik RouterOS labs covering routing, firewall, NAT, VPN, and network troubleshooting.
+# 
 
-## Status
+# A collection of hands-on MikroTik RouterOS labs focused on
 
-Planning — projects will be added once they have been built, tested, and documented.
+# network engineering, practical implementation, troubleshooting,
 
-## Repository Structure
+# and technical documentation.
 
-Each completed lab will include an overview, topology, configurations, verification evidence, and lessons learned.
+# 
 
-## Notes
+# \## Overview
 
-Configurations and files shared here will be sanitized and will not include passwords, private keys, customer data, or proprietary device images.
+# 
+
+# This repository contains practical networking scenarios
+
+# designed to demonstrate MikroTik RouterOS capabilities
+
+# in virtualized lab environments.
+
+# 
+
+# Each lab includes technical documentation, network topology,
+
+# device configurations, verification results, and troubleshooting
+
+# notes.
+
+# 
+
+# \## Technical Focus
+
+# 
+
+# \- IP Addressing and Subnetting
+
+# \- Routing
+
+# \- DHCP Services
+
+# \- Network Address Translation (NAT)
+
+# \- VLAN Configuration
+
+# \- Firewall and Network Security
+
+# \- VPN Technologies
+
+# \- Network Troubleshooting
+
+# 
+
+# \## Lab Environment
+
+# 
+
+# \- MikroTik RouterOS v7
+
+# \- MikroTik CHR
+
+# \- WinBox
+
+# \- PNETLab
+
+# \- VMware Workstation
+
+# \- Cisco IOS
+
+# \- Windows and Linux
+
+# 
+
+# \## Completed Labs
+
+# 
+
+# | ID | Lab | Technologies | Status |
+
+# |---|---|---|---|
+
+# | 01 | \[MikroTik Routing \& NAT](labs/01-mikrotik-routing-nat/) | DHCP, Routing, Source NAT, DNS | Completed |
+
+# 
+
+# \## Upcoming Labs
+
+# 
+
+# \- Static and Dynamic Routing
+
+# \- VLAN and Inter-VLAN Routing
+
+# \- Firewall and Access Control
+
+# \- VPN Configuration
+
+# \- Advanced Network Troubleshooting
+
+# 
+
+# \## Documentation
+
+# 
+
+# Each completed lab includes:
+
+# 
+
+# \- Network topology
+
+# \- IP addressing plan
+
+# \- Implementation details
+
+# \- Device configurations
+
+# \- Verification screenshots
+
+# \- Troubleshooting notes
+
+# \- Lessons learned
+
+# 
+
+# \## Disclaimer
+
+# 
+
+# All projects are implemented in controlled lab environments
+
+# for educational and practical purposes.
+
+# 
+
+# Operating system images and licensed software are not
+
+# included in this repository.
+
+# 
+
+# The configurations are intended for lab use and are not
+
+# presented as production-ready solutions.
+
+# 
+
+# \## Author
+
+# 
+
+# Amirhossein Nazemi
+
+# 
+
+# Network Engineering | IT Infrastructure | Technical Education
+
+# 
+
+# \[GitHub](https://github.com/amirhossein-nazemi) |
+
+# \[LinkedIn](https://ir.linkedin.com/in/amirhossein-nazemi-55a77a254)
+
