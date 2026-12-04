@@ -1,4 +1,4 @@
-# MikroTik RouterOS Labs
+# 🌐 MikroTik RouterOS Labs
 
 A collection of hands-on MikroTik RouterOS labs focused on
 network engineering, practical implementation, troubleshooting,
