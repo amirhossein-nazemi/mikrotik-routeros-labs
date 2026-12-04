@@ -4,7 +4,7 @@ A collection of hands-on MikroTik RouterOS labs focused on
 network engineering, practical implementation, troubleshooting,
 and technical documentation.
 
-## Overview
+## 📖 Overview
 
 This repository contains practical networking scenarios
 designed to demonstrate MikroTik RouterOS capabilities
@@ -14,7 +14,7 @@ Each lab includes technical documentation, network topology,
 device configurations, verification results, and troubleshooting
 notes.
 
-## Technical Focus
+## 🛠️ Technical Focus
 
 - IP Addressing and Subnetting
 - Routing
@@ -25,7 +25,7 @@ notes.
 - VPN Technologies
 - Network Troubleshooting
 
-## Lab Environment
+## 💻 Lab Environment
 
 - MikroTik RouterOS v7
 - MikroTik CHR
@@ -35,13 +35,13 @@ notes.
 - Cisco IOS
 - Windows and Linux
 
-## Completed Labs
+## ✅ Completed Labs
 
 | ID | Lab | Technologies | Status |
 |---|---|---|---|
 | 01 | [MikroTik Routing & NAT](labs/01-mikrotik-routing-nat/) | DHCP, Routing, Source NAT, DNS | Completed |
 
-## Upcoming Labs
+## 🚀 Upcoming Labs
 
 - Static and Dynamic Routing
 - VLAN and Inter-VLAN Routing
@@ -49,7 +49,7 @@ notes.
 - VPN Configuration
 - Advanced Network Troubleshooting
 
-## Documentation
+## 📚 Documentation
 
 Each completed lab includes:
 
@@ -61,7 +61,7 @@ Each completed lab includes:
 - Troubleshooting notes
 - Lessons learned
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 All projects are implemented in controlled lab environments
 for educational and practical purposes.
