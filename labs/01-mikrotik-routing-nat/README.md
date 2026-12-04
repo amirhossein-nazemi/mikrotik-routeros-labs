@@ -1,12 +1,12 @@
-# MikroTik Routing \& NAT Labs
+# 🌐 MikroTik Routing \& NAT Labs
 
-## Overview
+## 📖 Overview
 
 This lab demonstrates the implementation of a small business network using MikroTik RouterOS v7, Cisco switches, and Windows and Ubuntu clients in PNETLab environment.
 
 The main focus is DHCP Configuration, Routing between separate LAN segments, Source NAT, and internet connectivity verification.
 
-## Objectives
+## 🎯 Objectives
 
 - Configure WAN connectivity using a DHCP Client.
 - Configure two separate LAN networks.
@@ -16,7 +16,7 @@ The main focus is DHCP Configuration, Routing between separate LAN segments, Sou
 - Verify internet connectivity and DNS resolution.
 - Identify and troubleshoot connectivity issues.
 
-## Lab Environment
+## 💻 Lab Environment
 
 |    Device    |         Platform          |         Role          |
 |--------------|---------------------------|-----------------------|
@@ -41,7 +41,7 @@ The topology consists of two separate LAN segments connected to a Mikrotik route
 
 WAN connectivity is provided through PNETLab Cloud1, connected to VMware NAT network (VMnet8).
 
-## IP Addressing PLAN
+## 📋 IP Addressing PLAN
 
 | Device / Interface |    IP Address      | Role |
 |--------------------|--------------------|-----------------|
@@ -60,7 +60,7 @@ Client Addresses shown Above are the addresses assigned during the lab tests.
 | Office  | 192.168.10.10-192.168.10.20 | 192.168.10.1 |
 |   IT    | 192.168.20.10-192.168.20.20 | 192.168.20.1 |
 
-## Implementation
+## ⚙️ Implementation
 
 ### 1. WAN Configuration
 
@@ -148,7 +148,7 @@ Both clients successfully accessed external IP addresses and resolved domain nam
 
 ![NAT Counters](screenshots/19-nat-counters.png)
 
-## Troubleshooting
+## 🔎 Troubleshooting
 
 ### Windows Firewall
 
@@ -179,7 +179,7 @@ Separate VMware network adapters were used:
 
 This configuration separates lab WAN connectivity from the management network.
 
-## Project Files
+## 📂 Project Files
 
 ### Device Configurations
 
@@ -195,7 +195,7 @@ This configuration separates lab WAN connectivity from the management network.
 
 - [Complete Screenshot Collection](screenshots/)
 
-## Reproduction Requirements
+## 🔧 Reproduction Requirements
 
 - PNETLab environment
 - MikroTik RouterOS v7 CHR image
@@ -212,7 +212,7 @@ Client operating system settings must be configured separately where required.
 
 The exported lab has not yet been independently re-imported and verified.
 
-## Lessons Learned
+## 💡 Lessons Learned
 
 - Understanding the difference between routing and NAT.
 - Implementing DHCP services across multiple LAN segments.
@@ -222,7 +222,7 @@ The exported lab has not yet been independently re-imported and verified.
 - Working with multiple vendors and operating systems in a virtualized network environment.
 - Documenting network configurations and troubleshooting results.
 
-## Status
+## 📌 Status
 
 Completed — Implementation and Connectivity Testing
 
